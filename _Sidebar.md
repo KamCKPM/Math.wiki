@@ -1,4 +1,4 @@
-* [Fórmula cuadrática](https://friendly-giggle-r5jvwgw6jpj2x677.github.dev)
+* [Fórmula cuadrática](https://github.com/KamCKPM/Math/blob/Python/Raicescuadrada.py)
 * No sé
 * Tal vez
 * hola
